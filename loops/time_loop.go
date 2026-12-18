@@ -1,10 +1,11 @@
 package loops
 
 import (
-	"camgo/collections"
-	"camgo/commons"
 	"sync/atomic"
 	"time"
+
+	"github.com/gedo4547/camgo/collections"
+	"github.com/gedo4547/camgo/commons"
 )
 
 func NewTimeLoopMS(periodms uint32) *TimeLoop {

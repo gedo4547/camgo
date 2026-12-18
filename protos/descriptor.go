@@ -1,8 +1,9 @@
 package protos
 
 import (
-	"camgo/collections"
 	reflect "reflect"
+
+	"github.com/gedo4547/camgo/collections"
 
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	"google.golang.org/protobuf/reflect/protoregistry"

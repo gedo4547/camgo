@@ -1,15 +1,16 @@
 package consul
 
 import (
-	"camgo/addresses"
-	"camgo/cluster"
-	"camgo/collections"
-	"camgo/loops"
 	"log"
 	"net"
 	"strconv"
 	"time"
 	"uuid"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cluster"
+	"github.com/gedo4547/camgo/collections"
+	"github.com/gedo4547/camgo/loops"
 
 	"github.com/hashicorp/consul/api"
 	consul "github.com/hashicorp/consul/api"

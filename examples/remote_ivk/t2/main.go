@@ -1,18 +1,19 @@
 package main
 
 import (
-	"camgo/addresses"
-	"camgo/cluster"
-	"camgo/cluster/consul"
-	"camgo/cmpnts"
-	"camgo/convert"
-	"camgo/examples/remote_ivk/message"
-	"camgo/metrics/machine"
-	"camgo/protos"
-	"camgo/runtime"
-	"camgo/wraps"
 	"os"
 	"time"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cluster"
+	"github.com/gedo4547/camgo/cluster/consul"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/convert"
+	"github.com/gedo4547/camgo/examples/remote_ivk/message"
+	"github.com/gedo4547/camgo/metrics/machine"
+	"github.com/gedo4547/camgo/protos"
+	"github.com/gedo4547/camgo/runtime"
+	"github.com/gedo4547/camgo/wraps"
 )
 
 var ar *runtime.ActorRuntime = nil

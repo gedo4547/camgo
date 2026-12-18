@@ -1,12 +1,13 @@
 package remote
 
 import (
-	"camgo/actors"
-	"camgo/convert"
-	"camgo/protos"
 	context "context"
 	"log"
 	"net"
+
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/convert"
+	"github.com/gedo4547/camgo/protos"
 
 	grpc "google.golang.org/grpc"
 )

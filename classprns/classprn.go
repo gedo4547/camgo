@@ -1,8 +1,9 @@
 package classprns
 
 import (
-	"camgo/commons"
 	"errors"
+
+	"github.com/gedo4547/camgo/commons"
 )
 
 func NewClassprn[T any](fn func() (T, error)) *Classprn[T] {

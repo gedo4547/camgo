@@ -2,19 +2,20 @@ package main
 
 import (
 	"bytes"
-	"camgo/addresses"
-	"camgo/agreements"
-	"camgo/cluster"
-	"camgo/cmpnts"
-	"camgo/commons"
-	"camgo/metrics/machine/gpuinfo"
-	"camgo/wraps"
 	"fmt"
 	"io"
 	"net/http"
 	"os"
 	"text/tabwriter"
 	"time"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/agreements"
+	"github.com/gedo4547/camgo/cluster"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/commons"
+	"github.com/gedo4547/camgo/metrics/machine/gpuinfo"
+	"github.com/gedo4547/camgo/wraps"
 
 	"github.com/shirou/gopsutil/v4/cpu"
 	"github.com/shirou/gopsutil/v4/mem"

@@ -1,12 +1,13 @@
 package container
 
 import (
-	"camgo/collections"
-	"camgo/metrics"
-	"camgo/metrics/container/cpuinfo"
-	"camgo/metrics/container/gpuinfo"
 	"context"
 	"time"
+
+	"github.com/gedo4547/camgo/collections"
+	"github.com/gedo4547/camgo/metrics"
+	"github.com/gedo4547/camgo/metrics/container/cpuinfo"
+	"github.com/gedo4547/camgo/metrics/container/gpuinfo"
 )
 
 /*

@@ -1,9 +1,9 @@
 package runtime
 
 import (
-	"camgo/actors"
-	"camgo/cmpnts"
-	"camgo/wraps"
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/wraps"
 )
 
 type RuntimeMainor struct {

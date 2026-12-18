@@ -1,13 +1,14 @@
 package main
 
 import (
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/metrics/machine"
-	"camgo/runtime"
-	"camgo/wraps"
 	"os"
 	"time"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/metrics/machine"
+	"github.com/gedo4547/camgo/runtime"
+	"github.com/gedo4547/camgo/wraps"
 
 	"github.com/rs/zerolog"
 )

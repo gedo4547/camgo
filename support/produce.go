@@ -1,10 +1,11 @@
 package support
 
 import (
-	"camgo/actors"
-	"camgo/addresses"
-	"camgo/cmpnts"
 	"errors"
+
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
 )
 
 type Produce struct {

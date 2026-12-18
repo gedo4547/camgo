@@ -1,14 +1,15 @@
 package actors
 
 import (
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/collections"
-	"camgo/commons"
-	"camgo/loops"
-	"camgo/worlds"
 	"errors"
 	"time"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/collections"
+	"github.com/gedo4547/camgo/commons"
+	"github.com/gedo4547/camgo/loops"
+	"github.com/gedo4547/camgo/worlds"
 )
 
 var (

@@ -1,7 +1,7 @@
 package message
 
 import (
-	"camgo/agreements"
+	"github.com/gedo4547/camgo/agreements"
 )
 
 var (

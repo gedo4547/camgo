@@ -1,7 +1,7 @@
 package metrics
 
 import (
-	"camgo/actors"
+	"github.com/gedo4547/camgo/actors"
 
 	"github.com/rs/zerolog"
 )

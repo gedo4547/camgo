@@ -1,13 +1,14 @@
 package remote
 
 import (
-	"camgo/actors"
-	"camgo/addresses"
-	"camgo/mails"
-	"camgo/protos"
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/mails"
+	"github.com/gedo4547/camgo/protos"
 
-	"camgo/utility"
 	"errors"
+
+	"github.com/gedo4547/camgo/utility"
 
 	"github.com/rs/zerolog"
 	"google.golang.org/grpc/codes"

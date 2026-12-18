@@ -1,12 +1,12 @@
 package support
 
 import (
-	"camgo/actors"
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/collections"
-	"camgo/defaults"
-	"camgo/metrics"
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/collections"
+	"github.com/gedo4547/camgo/defaults"
+	"github.com/gedo4547/camgo/metrics"
 )
 
 func NewFleet() *Fleet {

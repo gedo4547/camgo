@@ -1,11 +1,12 @@
 package machine
 
 import (
-	"camgo/collections"
-	"camgo/metrics"
-	"camgo/metrics/machine/cpuinfo"
-	"camgo/metrics/machine/gpuinfo"
 	"time"
+
+	"github.com/gedo4547/camgo/collections"
+	"github.com/gedo4547/camgo/metrics"
+	"github.com/gedo4547/camgo/metrics/machine/cpuinfo"
+	"github.com/gedo4547/camgo/metrics/machine/gpuinfo"
 )
 
 type DefaultMachineEnvCollector struct {

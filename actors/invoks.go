@@ -1,12 +1,13 @@
 package actors
 
 import (
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/commons"
-	"camgo/io"
-	"camgo/mails"
 	"errors"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/commons"
+	"github.com/gedo4547/camgo/io"
+	"github.com/gedo4547/camgo/mails"
 )
 
 type Invoks struct {

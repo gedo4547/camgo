@@ -1,8 +1,9 @@
 package remote
 
 import (
-	"camgo/protos"
 	context "context"
+
+	"github.com/gedo4547/camgo/protos"
 )
 
 func NewGrpcReceiver(fn func(ctx context.Context, req *protos.PRequest) (*protos.PResponse, error)) *GrpcReceiver {

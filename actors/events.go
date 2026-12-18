@@ -1,6 +1,6 @@
 package actors
 
-import "camgo/cmpnts"
+import "github.com/gedo4547/camgo/cmpnts"
 
 var (
 	stop = &stopEvent{}

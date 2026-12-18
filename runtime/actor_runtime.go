@@ -1,25 +1,27 @@
 package runtime
 
 import (
-	"camgo/actors"
-	"camgo/addresses"
-	"camgo/metrics"
-	"camgo/metrics/machine"
-	"camgo/utility"
 	"strconv"
 
-	"camgo/cluster"
-	"camgo/cmpnts"
-	"camgo/defaults"
-	"camgo/logger"
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/metrics"
+	"github.com/gedo4547/camgo/metrics/machine"
+	"github.com/gedo4547/camgo/utility"
 
-	"camgo/remote"
-	"camgo/support"
-	"camgo/wraps"
+	"github.com/gedo4547/camgo/cluster"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/defaults"
+	"github.com/gedo4547/camgo/logger"
+
 	"errors"
 	"os"
 	"runtime"
 	"time"
+
+	"github.com/gedo4547/camgo/remote"
+	"github.com/gedo4547/camgo/support"
+	"github.com/gedo4547/camgo/wraps"
 )
 
 var configure = func(silo *cmpnts.Silo) {

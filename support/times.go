@@ -1,9 +1,10 @@
 package support
 
 import (
-	"camgo/cmpnts"
-	"camgo/worlds"
 	"time"
+
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/worlds"
 )
 
 type Times struct {

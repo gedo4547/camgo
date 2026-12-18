@@ -1,14 +1,15 @@
 package main
 
 import (
-	"camgo/actors"
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/convert"
-	"camgo/metrics/machine"
-	"camgo/runtime"
 	"os"
 	"time"
+
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/convert"
+	"github.com/gedo4547/camgo/metrics/machine"
+	"github.com/gedo4547/camgo/runtime"
 )
 
 var ar *runtime.ActorRuntime = nil

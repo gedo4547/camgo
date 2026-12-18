@@ -1,10 +1,10 @@
 package remote
 
 import (
-	"camgo/actors"
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/mails"
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/mails"
 
 	"github.com/rs/zerolog"
 )

@@ -1,8 +1,9 @@
 package mails
 
 import (
-	"camgo/protos"
 	"strings"
+
+	"github.com/gedo4547/camgo/protos"
 )
 
 func NewInstrT1[TReq any]() Instr {

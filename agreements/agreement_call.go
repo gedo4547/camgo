@@ -1,12 +1,13 @@
 package agreements
 
 import (
-	"camgo/addresses"
-	"camgo/classprns"
-	"camgo/commons"
-	"camgo/mails"
-	"camgo/wraps"
 	"errors"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/classprns"
+	"github.com/gedo4547/camgo/commons"
+	"github.com/gedo4547/camgo/mails"
+	"github.com/gedo4547/camgo/wraps"
 )
 
 func NewAgreementCall[TRequest any, TResponse any]() *AgreementCall[TRequest, TResponse] {

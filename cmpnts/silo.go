@@ -1,11 +1,12 @@
 package cmpnts
 
 import (
-	"camgo/classprns"
-	"camgo/collections"
 	"fmt"
 	"iter"
 	"reflect"
+
+	"github.com/gedo4547/camgo/classprns"
+	"github.com/gedo4547/camgo/collections"
 )
 
 func NewSilo(carrierCite func() any) *Silo {

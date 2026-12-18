@@ -1,6 +1,6 @@
 package cmpnts
 
-import "camgo/classprns"
+import "github.com/gedo4547/camgo/classprns"
 
 type Feature struct {
 	silo *Silo

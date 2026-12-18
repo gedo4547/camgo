@@ -1,11 +1,12 @@
 package support
 
 import (
-	"camgo/actors"
-	"camgo/cmpnts"
-	"camgo/worlds"
 	"errors"
 	"sync"
+
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/worlds"
 )
 
 var taskPool sync.Pool = sync.Pool{New: func() any {

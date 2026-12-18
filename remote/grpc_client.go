@@ -1,11 +1,12 @@
 package remote
 
 import (
-	"camgo/mails"
-	"camgo/protos"
-	"camgo/utility"
 	context "context"
 	"time"
+
+	"github.com/gedo4547/camgo/mails"
+	"github.com/gedo4547/camgo/protos"
+	"github.com/gedo4547/camgo/utility"
 
 	grpc "google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"

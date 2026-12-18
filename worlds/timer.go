@@ -1,9 +1,10 @@
 package worlds
 
 import (
-	"camgo/commons"
-	"camgo/loops"
 	"sync/atomic"
+
+	"github.com/gedo4547/camgo/commons"
+	"github.com/gedo4547/camgo/loops"
 )
 
 var timerLoop *loops.TimeLoop = loops.NewTimeLoopMS(5)

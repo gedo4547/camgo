@@ -1,11 +1,12 @@
 package utility
 
 import (
-	"camgo/addresses"
-	"camgo/commons"
-	"camgo/mails"
-	"camgo/protos"
 	"errors"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/commons"
+	"github.com/gedo4547/camgo/mails"
+	"github.com/gedo4547/camgo/protos"
 )
 
 func ToProtoSuid(id commons.SuId) *protos.PSuId {
@@ -83,7 +84,7 @@ func ToEnvelope(envelope *protos.PEnvelope) mails.Envelope {
 }
 
 func ToError(err *protos.PError) error {
-	return errors.New("remote:"+err.Text)
+	return errors.New("remote:" + err.Text)
 }
 
 /**

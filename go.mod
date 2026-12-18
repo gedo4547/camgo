@@ -1,4 +1,4 @@
-module camgo
+module github.com/gedo4547/camgo
 
 go 1.27.1
 

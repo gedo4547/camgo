@@ -1,10 +1,10 @@
 package actors
 
 import (
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/depends"
-	"camgo/logger"
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/depends"
+	"github.com/gedo4547/camgo/logger"
 
 	"github.com/rs/zerolog"
 )

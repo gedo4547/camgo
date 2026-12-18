@@ -1,10 +1,11 @@
 package depends
 
 import (
-	"camgo/cmpnts"
-	"camgo/worlds"
 	"errors"
 	"time"
+
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/worlds"
 )
 
 func NewCached() *Cached {

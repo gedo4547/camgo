@@ -1,10 +1,11 @@
 package cluster
 
 import (
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/collections"
 	"errors"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/collections"
 )
 
 type ClusterState int

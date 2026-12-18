@@ -1,10 +1,11 @@
 package actors
 
 import (
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/loops"
 	"reflect"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/loops"
 )
 
 func newActoress1(addr addresses.Address, size uint32, sysp func() *ActorSystem) *Actoress {

@@ -1,12 +1,13 @@
 package support
 
 import (
-	"camgo/actors"
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/commons"
-	"camgo/mails"
 	"errors"
+
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/commons"
+	"github.com/gedo4547/camgo/mails"
 )
 
 type OutputCallResponseDelegate func(result commons.OpResult[any])

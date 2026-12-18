@@ -1,13 +1,14 @@
 package remote
 
 import (
-	"camgo/actors"
-	"camgo/commons"
-	"camgo/mails"
-	"camgo/protos"
-	"camgo/utility"
 	"context"
 	"errors"
+
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/commons"
+	"github.com/gedo4547/camgo/mails"
+	"github.com/gedo4547/camgo/protos"
+	"github.com/gedo4547/camgo/utility"
 
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/reflect/protoreflect"

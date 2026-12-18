@@ -1,11 +1,12 @@
 package support
 
 import (
-	"camgo/actors"
-	"camgo/cmpnts"
-	"camgo/collections"
-	"camgo/mails"
 	"errors"
+
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/collections"
+	"github.com/gedo4547/camgo/mails"
 )
 
 type InputRequestDelegate func(mail *mails.Mail)

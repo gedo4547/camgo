@@ -1,8 +1,9 @@
 package depends
 
 import (
-	"camgo/cmpnts"
 	"errors"
+
+	"github.com/gedo4547/camgo/cmpnts"
 )
 
 func NewDepend() *Depend {

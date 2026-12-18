@@ -1,8 +1,8 @@
 package mails
 
 import (
-	"camgo/addresses"
-	"camgo/commons"
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/commons"
 )
 
 func NewEnvelope(id commons.SuId, instr Instr, startpoint addresses.PID, endpoint addresses.PID, timeoutms uint32) Envelope {

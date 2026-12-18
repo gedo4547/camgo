@@ -1,10 +1,11 @@
 package wraps
 
 import (
-	"camgo/commons"
-	"camgo/mails"
-	"camgo/support"
 	"errors"
+
+	"github.com/gedo4547/camgo/commons"
+	"github.com/gedo4547/camgo/mails"
+	"github.com/gedo4547/camgo/support"
 )
 
 func NewTelltext[TMessage any](mail *mails.Mail) Telltextwrap[TMessage] {

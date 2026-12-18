@@ -1,12 +1,13 @@
 package runtime
 
 import (
-	"camgo/addresses"
-	"camgo/cluster"
-	"camgo/metrics"
 	"errors"
 	"io"
 	"os"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cluster"
+	"github.com/gedo4547/camgo/metrics"
 
 	"github.com/rs/zerolog"
 )

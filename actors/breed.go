@@ -1,11 +1,12 @@
 package actors
 
 import (
-	"camgo/addresses"
-	"camgo/cmpnts"
-	"camgo/collections"
 	"errors"
 	"iter"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/collections"
 )
 
 func newBreed(sp func() *ActorSystem) *RemoteBreed {

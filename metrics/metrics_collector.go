@@ -1,15 +1,16 @@
 package metrics
 
 import (
-	"camgo/actors"
-	"camgo/addresses"
-	"camgo/collections"
-	"camgo/loops"
-	"camgo/remote"
-	"camgo/utility"
 	"encoding/json"
 	"net/http"
 	"time"
+
+	"github.com/gedo4547/camgo/actors"
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/collections"
+	"github.com/gedo4547/camgo/loops"
+	"github.com/gedo4547/camgo/remote"
+	"github.com/gedo4547/camgo/utility"
 
 	"github.com/rs/zerolog"
 )

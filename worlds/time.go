@@ -1,9 +1,10 @@
 package worlds
 
 import (
-	"camgo/loops"
 	"sync/atomic"
 	"time"
+
+	"github.com/gedo4547/camgo/loops"
 )
 
 var (

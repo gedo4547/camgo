@@ -1,16 +1,17 @@
 package main
 
 import (
-	"camgo/addresses"
-	"camgo/agreements"
-	"camgo/cmpnts"
-	"camgo/commons"
-	"camgo/metrics/machine"
-	"camgo/protos"
-	"camgo/runtime"
-	"camgo/wraps"
 	"os"
 	"time"
+
+	"github.com/gedo4547/camgo/addresses"
+	"github.com/gedo4547/camgo/agreements"
+	"github.com/gedo4547/camgo/cmpnts"
+	"github.com/gedo4547/camgo/commons"
+	"github.com/gedo4547/camgo/metrics/machine"
+	"github.com/gedo4547/camgo/protos"
+	"github.com/gedo4547/camgo/runtime"
+	"github.com/gedo4547/camgo/wraps"
 )
 
 var ar *runtime.ActorRuntime = nil
