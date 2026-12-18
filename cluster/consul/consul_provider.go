@@ -151,9 +151,6 @@ func (c *ConsulProvider) registerService(bindEndpoint string) error {
 	if err != nil {
 		return err
 	}
-	if err != nil {
-		return err
-	}
 	t_serviceId := uuid.New().String()
 	registration := &consul.AgentServiceRegistration{
 		Name:    c.master.GetCurrentAddress().GetClusterId(),
