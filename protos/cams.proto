@@ -1,0 +1,61 @@
+syntax = "proto3";
+package cams;
+
+option csharp_namespace = "Camcs.Protos";
+option go_package = "./protos";
+
+message PSuId
+{
+  uint64 low = 1;
+  uint64 high = 2;
+}
+
+message PAddress
+{
+  string clusterId = 1;
+  string serviceId = 2;
+}
+
+message PPID
+{
+  PAddress cluster = 1;
+  uint32 kind = 2;
+  string name = 3;
+}
+
+message PInstr
+{
+  string reqfullName = 1;
+  string resfullName = 2;
+  bool remoter = 3;
+}
+
+message PEnvelope
+{
+    PSuId id = 1;
+    PInstr instr = 2;
+    PPID startpoint = 3;
+    PPID endpoint = 4;
+    uint32 timeoutms = 5;
+}
+
+message PError
+{
+  string text = 1;
+}
+
+message PRequest
+{
+    PEnvelope envelope  = 1;
+    bytes package = 2;
+}
+
+message PResponse
+{
+    int32 type = 1;
+    bytes package = 2;
+}
+
+service GRpcService {
+  rpc Ask(PRequest) returns (PResponse);
+}

@@ -1,0 +1,22 @@
+syntax = "proto3";
+package message;
+
+option csharp_namespace = "Camcs.Message";
+option go_package = "./message";
+
+
+
+message TellData
+{
+    string tellstr1 = 1;
+}
+
+message CallDataReq
+{
+    string callstrReq1 = 1;
+}
+
+message CallDataRes
+{
+    string callstrRes1 = 1;
+}
